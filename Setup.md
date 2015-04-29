@@ -1,5 +1,3 @@
-# Mechanical Tsar Setup
-
 Make sure that the following dependencies are installed:
 
 * Linux,
