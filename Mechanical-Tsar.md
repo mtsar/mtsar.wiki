@@ -1,5 +1,3 @@
-# Mechanical Tsar
-
 ## Architecture
 
 Worker, Application, Engine.
