@@ -48,4 +48,9 @@ Finally, enable (`sudo systemctl enable mtsar`) and start (`sudo systemctl start
 
 ## Docker
 
+1. `git clone git@github.com:dustalov/mtsar.git mtsar && cd mtsar`
+2. `cp -f environment.sample.yml development.yml` then customize it
+3. `docker build -t mtsar .`
+4. `docker run --name mtsar mtsar`
+
 ## Heroku
