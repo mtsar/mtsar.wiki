@@ -15,3 +15,7 @@ Make sure that the following dependencies are installed:
 ## Running
 
 * `java -jar target/mtsar-XXX.jar server environment.yml`
+
+## Deploying
+
+There are many deployment options for Mechanical Tsar making to possible to start the annotation process in a few minutes. Consider such options as [[systemd|Running on systemd]], [[Docker|Running on Docker]] or [[Heroku|Running on Heroku]].
