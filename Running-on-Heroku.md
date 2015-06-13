@@ -7,6 +7,7 @@ Quite obvious.
 ```yaml
 server:
     type: simple
+    applicationContextPath: /
     connector:
         type: http
         port: 8080
