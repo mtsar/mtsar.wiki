@@ -1,5 +1,7 @@
 # Mechanical Tsar
 
+![Dashboard](wiki/images/Dashboard.png)
+
 ## Architecture
 
 Worker, Application, Engine.
