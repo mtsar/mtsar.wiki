@@ -1,5 +1,7 @@
 # Mechanical Tsar
 
+## Dashboard
+
 ![Dashboard](wiki/images/Dashboard.png)
 
 ## Architecture
