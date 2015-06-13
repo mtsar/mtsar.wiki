@@ -14,7 +14,7 @@ JVM_OPTIONS=-Xms512m -Xmx512m
 
 ### System Configuration
 
-Configure Mechanical Tsar and store the resulting YAML configuration as `/srv/mtsar/mtsar.yml` (see [[Building]] for details).
+Configure Mechanical Tsar and store the resulting YAML configuration as `/srv/mtsar/environment.yml` (see [[Building]] for details).
 
 ### Service File
 
@@ -29,7 +29,7 @@ After=local-fs.target network.target
 User=mtsar
 EnvironmentFile=/srv/mtsar/environment
 WorkingDirectory=/srv/mtsar
-ExecStart=/usr/java/default/bin/java -jar -server $JVM_OPTIONS mtsar.jar server /srv/mtsar/mtsar.yml
+ExecStart=/usr/java/default/bin/java -jar -server $JVM_OPTIONS mtsar.jar server /srv/mtsar/environment.yml
 Restart=always
 
 [Install]
