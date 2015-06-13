@@ -15,7 +15,3 @@ Make sure that the following dependencies are installed:
 ## Running
 
 * `java -jar target/mtsar-XXX.jar server environment.yml`
-
-## systemd
-
-TODO
