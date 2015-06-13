@@ -36,9 +36,11 @@ Restart=always
 WantedBy=multi-user.target
 ```
 
-### Database Migrations
+### First Time Setup
 
-Run database migrations using `/usr/java/default/bin/java -jar mtsar.jar db migrate /srv/mtsar/mtsar.yml`. This should be done only once at first time setup.
+Run database migrations using `/usr/java/default/bin/java -jar mtsar.jar db migrate /srv/mtsar/mtsar.yml`.
+
+Create a special user for Mechanical Tsar (`sudo useradd mtsar`) and change the ownership of the `/srv/mtsar` content: `sudo chown -R mtsar:mtsar /srv/mtsar`.
 
 ### Running
 
