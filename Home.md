@@ -10,7 +10,7 @@ Worker, Application, Engine.
 
 ### Programming Interface
 
-The API of Mechanical Tsar is designed in the RESTful style. Since that it is oftenly changed, it is reasonable to consider the `http://<server>:<port>/application.wadl` description as the only trustworthy source.
+The API of Mechanical Tsar is designed in the RESTful style. Since that it is oftenly changed, it is reasonable to consider the `http://<server>:<port>/application.wadl` description as the only trustworthy source. However, it is represented at the [[API]] page.
 
 ## Processors
 
