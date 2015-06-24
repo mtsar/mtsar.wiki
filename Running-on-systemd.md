@@ -38,6 +38,12 @@ Run database migrations using `/usr/java/default/bin/java -jar mtsar.jar db migr
 
 Create a special user for Mechanical Tsar (`sudo useradd mtsar`) and change the ownership of the `/srv/mtsar` content: `sudo chown -R mtsar:mtsar /srv/mtsar`.
 
+## nginx
+
+`setsebool -P httpd_can_network_connect on`
+
+http://gary-rowe.com/agilestack/2013/02/13/an-nginx-config-file-for-dropwizard-with-static-content/
+
 ## Running
 
 Finally, enable (`sudo systemctl enable mtsar`) and start (`sudo systemctl start mtsar`) Mechanical Tsar.
