@@ -1,4 +1,4 @@
-1. `git clone git@github.com:dustalov/mtsar.git mtsar && cd mtsar`
+1. `git clone https://github.com/dustalov/mtsar.git mtsar && cd mtsar`
 2. `cp -f environment.sample.yml environment.yml` then customize it
 3. `docker build -t mtsar .`
 4. `docker-compose up -d postgres` and ensure that the PostgreSQL has been started
