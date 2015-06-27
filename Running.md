@@ -7,14 +7,14 @@ Make sure that the following dependencies are installed:
 
 ## Setup
 
-1. `git clone git@github.com:dustalov/mtsar.git mtsar && cd mtsar`
-2. `cp -f environment.sample.yml environment.yml` then customize it
+1. `git clone https://github.com/dustalov/mtsar.git mtsar && cd mtsar`
+2. `cp -f environment.sample.yml mtsar.yml` then customize it
 3. `mvn package` builds `target/mtsar-XXX.jar`
-4. `java -jar target/mtsar-XXX.jar db migrate environment.yml`
+4. `java -jar target/mtsar-XXX.jar db migrate mtsar.yml`
 
 ## Running
 
-* `java -jar target/mtsar-XXX.jar server environment.yml`
+* `java -jar target/mtsar-XXX.jar server mtsar.yml`
 
 ## Deploying
 
