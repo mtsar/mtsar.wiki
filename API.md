@@ -16,3 +16,9 @@ GET|`/processes/{process}/tasks/{task}/answers`|List the task answers.
 GET|`/processes/{process}/answers`|List the process' answers.
 GET|`/processes/{process}/answers/{answer}`|Get the answer.
 POST|`/processes/{process}/answers`|Submit an answer to the task.
+
+## Batch task uploading
+
+It is possible to upload task batches using `multipart/form-data` by doing POST `/processes/{process}/tasks` with `file` parameter specifying the CSV file. The format is `external_id`, `type`, `description`, `answers`, `datetime`.
+
+`$ curl -F file=@tasks.csv http://{endpoint}/processes/{process}/tasks`
