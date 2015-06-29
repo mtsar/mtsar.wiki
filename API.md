@@ -13,6 +13,7 @@ GET|`/processes/{process}/tasks`|List the process' tasks.
 POST|`/processes/{process}/tasks`|Create a task.
 GET|`/processes/{process}/tasks/{task}`|Get the task.
 GET|`/processes/{process}/tasks/{task}/answers`|List the task answers.
+DELETE|`/processes/{process}/tasks`|Delete tasks.
 GET|`/processes/{process}/answers`|List the process' answers.
 GET|`/processes/{process}/answers/{answer}`|Get the answer.
 POST|`/processes/{process}/answers`|Submit an answer to the task.
