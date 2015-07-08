@@ -1,3 +1,7 @@
+`docker run -v /path/to/log:/var/log/mtsar -e POSTGRES_PORT_5432_TCP_ADDR=192.168.1.2 -p 8080:8080 -p 8081:8081 --restart=always --name=mtsar -d nlpub/mtsar`
+
+## Some old information
+
 1. `git clone https://github.com/dustalov/mtsar.git mtsar && cd mtsar`
 2. `cp -f environment.sample.yml environment.yml` then customize it
 3. `docker build -t mtsar .`
