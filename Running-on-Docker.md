@@ -1,4 +1,9 @@
-`docker run -v /path/to/log:/var/log/mtsar -e POSTGRES_PORT_5432_TCP_ADDR=192.168.1.2 -p 8080:8080 -p 8081:8081 --restart=always --name=mtsar -d nlpub/mtsar`
+```
+docker run -v /path/to/log:/var/log/mtsar \
+  -e POSTGRES_PORT_5432_TCP_ADDR=192.168.1.2 \
+  -p 8080:8080 -p 8081:8081 --restart=always --name=mtsar \
+  -d nlpub/mtsar
+```
 
 ## Some old information
 
