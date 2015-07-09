@@ -7,7 +7,7 @@ docker run -v /path/to/log:/var/log/mtsar \
   -d nlpub/mtsar
 ```
 
-## Custom-Built Docker Image
+## Custom Docker Image
 
 * `git clone https://github.com/dustalov/mtsar.git mtsar && cd mtsar`
 * `docker build -t mtsar .`
@@ -19,7 +19,7 @@ docker run -v /path/to/log:/var/log/mtsar \
   -d mtsar
 ```
 
-## Custom-Built Image with Docker Compose
+## Docker Compose
 
 1. `git clone https://github.com/dustalov/mtsar.git mtsar && cd mtsar`
 3. `docker build -t mtsar .`
