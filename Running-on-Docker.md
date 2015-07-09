@@ -9,9 +9,8 @@ docker run -v /path/to/log:/var/log/mtsar \
 
 ## Custom-Built Docker Image
 
-`git clone https://github.com/dustalov/mtsar.git mtsar && cd mtsar`
-
-`docker build -t mtsar .`
+* `git clone https://github.com/dustalov/mtsar.git mtsar && cd mtsar`
+* `docker build -t mtsar .`
 
 ```
 docker run -v /path/to/log:/var/log/mtsar \
