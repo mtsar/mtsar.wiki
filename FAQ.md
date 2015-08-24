@@ -1,1 +1,3 @@
-Nobody asked anything.
+## Why are you reinventing the [MTurk](https://www.mturk.com/mturk/welcome)?
+
+Since that task submission to [Amazon Mechanical Turk](https://www.mturk.com/mturk/welcome) is available only to those who have a U.S. billing address, it seems to be quite difficult to use it in other countries. Despite that there are many great crowdsourcing platforms like [CrowdFlower](http://www.crowdflower.com/), [Microworkers](https://microworkers.com/), [Prolific Academic](https://www.prolific.ac/), etc., the requester may be interested in a private crowd solution.
