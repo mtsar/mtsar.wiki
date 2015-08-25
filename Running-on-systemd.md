@@ -1,4 +1,4 @@
-It is necessary to build Mechanical Tsar before proceeding to the deployment (see [[Building]]). Assuming that the software has been compiled successfully, select a directory like `/srv/mtsar` in which deployment will be done.
+Although it is recommended to use [[Docker|Running on Docker]] or [[Heroku|Running on Heroku]] to run Mechanical Tsar, one may be interested in running it on an arbitrary Linux system. This kind of deployment requires Mechanical Tsar to be successfully compiled (see [[Running]]). Assuming that the software has been compiled successfully, select a directory like `/srv/mtsar` in which the software will be deployed.
 
 ## Environment Variables
 
