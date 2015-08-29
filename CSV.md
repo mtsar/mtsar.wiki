@@ -1,0 +1,1 @@
+Mechanical Tsar uses the CSV format for representing tasks, answers and workers.
