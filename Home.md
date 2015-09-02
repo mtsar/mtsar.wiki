@@ -16,17 +16,20 @@ The API of Mechanical Tsar is designed in the RESTful style. Since that it is of
 
 ### Worker Rankers
 
-* Zero Ranker (`mtsar.processors.worker.ZeroRanker`)
-* Random Ranker (`mtsar.processors.worker.RandomRanker`)
+* Zero (`mtsar.processors.worker.ZeroRanker`)
+* Random (`mtsar.processors.worker.RandomRanker`)
 
 ### Task Allocators
 
-* Random Allocator (`mtsar.processors.task.RandomAllocator`)
+* Random (`mtsar.processors.task.RandomAllocator`)
+* Inverse Count (`mtsar.processors.task.InverseCountAllocator`)
+* Fixed Number (`mtsar.processors.task.FixedNumberAllocator`)
 
 ### Answer Aggregators
 
-* Random Picking (`mtsar.processors.answer.RandomAggregator`)
+* Random (`mtsar.processors.answer.RandomAggregator`)
 * Majority Voting (`mtsar.processors.answer.MajorityVoting`)
+* [Karger, Oh & Shah](http://pubsonline.informs.org/doi/abs/10.1287/opre.2013.1235) (`mtsar.processors.answer.KOSAggregator`)
 
 ## Citation
 
