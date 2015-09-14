@@ -22,6 +22,7 @@ docker run -v /path/to/log:/var/log/mtsar \
 ## Docker Compose
 
 1. `git clone https://github.com/dustalov/mtsar.git mtsar && cd mtsar`
-4. `docker-compose -f docker-compose.yml.example up -d postgres` and ensure that the PostgreSQL has been started
-5. `docker-compose -f docker-compose.yml.example run --rm app /mtsar/mtsar.sh db migrate` for the first time
-6. `docker-compose -f docker-compose.yml.example up --no-recreate -d app`
+2. `cp docker-compose.yml.example docker-compose.yml`
+3. `docker-compose up -d postgres` and ensure that the PostgreSQL has been started
+4. `docker-compose run --rm app /mtsar/mtsar.sh db migrate` for the first time
+5. `docker-compose up --no-recreate -d app`
