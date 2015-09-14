@@ -1,10 +1,10 @@
-## Official [Docker Image](https://hub.docker.com/r/nlpub/mtsar/)
+## Official [Docker Image](https://hub.docker.com/r/mtsar/mtsar/)
 
 ```
 docker run -v /path/to/log:/var/log/mtsar \
   -e POSTGRES_PORT_5432_TCP_ADDR=192.168.1.2 \
   -p 8080:8080 -p 8081:8081 --restart=always --name=mtsar \
-  -d nlpub/mtsar
+  -d mtsar/mtsar
 ```
 
 ## Custom Docker Image
