@@ -5,4 +5,7 @@
 ## 0.1.0 (Planned)
 
 * [ ] Task answers are not arrays.
+
+## 0.0.1 (Planned)
+
 * [ ] Process → Stage
