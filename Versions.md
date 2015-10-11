@@ -6,6 +6,6 @@
 
 * [ ] Task answers are not arrays.
 
-## 0.0.1 (Planned)
+## 0.1.1 (Planned)
 
 * [ ] Process → Stage
