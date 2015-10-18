@@ -8,6 +8,7 @@ GET|`/processes/{process}`|Get the process description.
 GET|`/processes/{process}/workers`|List the process' workers.
 POST|`/processes/{process}/workers`|Create a worker.
 GET|`/processes/{process}/workers/{worker}`|Get the worker.
+GET|`/processes/{process}/workers/tagged/{tag}`|Get a worker by the tag.
 GET|`/processes/{process}/workers/{worker}/task`|Allocate a task to the worker.
 DELETE|`/processes/{process}/workers`|Delete workers.
 GET|`/processes/{process}/tasks`|List the process' tasks.
