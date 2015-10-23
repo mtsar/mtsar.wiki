@@ -1,5 +1,7 @@
 # Mechanical Tsar
 
+![Mechanical Tsar](wiki/dustalov/mtsar/images/Logo.png)
+
 ## Dashboard
 
 ![Dashboard](wiki/images/Dashboard.png)
