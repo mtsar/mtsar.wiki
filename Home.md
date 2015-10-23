@@ -1,6 +1,6 @@
 # Mechanical Tsar
 
-![Mechanical Tsar](images/Logo.png)
+![Mechanical Tsar](wiki/images/Logo.png)
 
 ## Dashboard
 
