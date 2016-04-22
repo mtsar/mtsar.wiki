@@ -7,14 +7,11 @@
 * Switching to [basepom](https://github.com/basepom/basepom).
 * Switching to [maven-release-plugin](https://maven.apache.org/maven-release/maven-release-plugin/).
 
-## v0.0.2
-
-* Module decoupling.
-* Getting rid of [JitPack](https://jitpack.io).
-
 ## v0.1.0
 
 * Explicit task pooling.
+* Module decoupling.
+* Getting rid of [JitPack](https://jitpack.io).
 
 ## v0.2.0
 
