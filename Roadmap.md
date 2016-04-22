@@ -4,7 +4,6 @@
 
 * Answer aggregation for multiple choice tasks.
 * Command-line interface for answer aggregation.
-* Switching to [basepom](https://github.com/basepom/basepom).
 * Switching to [maven-release-plugin](https://maven.apache.org/maven-release/maven-release-plugin/).
 
 ## v0.1.0
