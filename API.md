@@ -3,26 +3,26 @@ The API of Mechanical Tsar is designed in the RESTful style. Since that it is of
 Method | Action | Description
 -------|--------|------------
 GET|`/version`|Get the Mechanical Tsar version.
-GET|`/processes`|List the active processes.
-GET|`/processes/{process}`|Get the process description.
-GET|`/processes/{process}/workers`|List the process' workers.
-POST|`/processes/{process}/workers`|Create a worker.
-GET|`/processes/{process}/workers/{worker}`|Get the worker.
-GET|`/processes/{process}/workers/tagged/{tag}`|Get a worker by the tag.
-GET|`/processes/{process}/workers/{worker}/task`|Allocate a task to the worker.
-DELETE|`/processes/{process}/workers`|Delete workers.
-GET|`/processes/{process}/tasks`|List the process' tasks.
-POST|`/processes/{process}/tasks`|Create a task.
-GET|`/processes/{process}/tasks/{task}`|Get the task.
-GET|`/processes/{process}/tasks/{task}/answers`|List the task answers.
-POST|`/processes/{process}/tasks/{task}/answers`|Submit an answer to the task.
-DELETE|`/processes/{process}/tasks`|Delete tasks.
-GET|`/processes/{process}/answers`|List the process' answers.
-GET|`/processes/{process}/answers/{answer}`|Get the answer.
-DELETE|`/processes/{process}/answers`|Delete answers.
+GET|`/stages`|List the active stages.
+GET|`/stages/{stage}`|Get the stage description.
+GET|`/stages/{stage}/workers`|List the stage workers.
+POST|`/stages/{stage}/workers`|Create a worker.
+GET|`/stages/{stage}/workers/{worker}`|Get the worker.
+GET|`/stages/{stage}/workers/tagged/{tag}`|Get a worker by the tag.
+GET|`/stages/{stage}/workers/{worker}/task`|Allocate a task to the worker.
+DELETE|`/stages/{stage}/workers`|Delete workers.
+GET|`/stages/{stage}/tasks`|List the stage tasks.
+POST|`/stages/{stage}/tasks`|Create a task.
+GET|`/stages/{stage}/tasks/{task}`|Get the task.
+GET|`/stages/{stage}/tasks/{task}/answers`|List the task answers.
+POST|`/stages/{stage}/tasks/{task}/answers`|Submit an answer to the task.
+DELETE|`/stages/{stage}/tasks`|Delete tasks.
+GET|`/stages/{stage}/answers`|List the stage answers.
+GET|`/stages/{stage}/answers/{answer}`|Get the answer.
+DELETE|`/stages/{stage}/answers`|Delete answers.
 
 ## Batch task uploading
 
-It is possible to upload task batches using `multipart/form-data` by doing POST `/processes/{process}/tasks` with `file` parameter specifying the CSV file. The format is `external_id`, `type`, `description`, `answers`, `datetime`.
+It is possible to upload task batches by doing POST `/stages/{stage}/tasks` with the `file` parameter specifying the CSV file passed as the `multipart/form-data` MIME type. The format is `tags`, `type`, `description`, `answers`, `datetime`.
 
-`$ curl -F file=@tasks.csv http://{endpoint}/processes/{process}/tasks`
+`$ curl -F file=@tasks.csv http://{endpoint}/stages/{stage}/tasks`
